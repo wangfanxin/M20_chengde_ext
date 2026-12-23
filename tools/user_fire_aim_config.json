@@ -1,0 +1,18 @@
+{
+    "min_fire_temp_c":  27.0,
+    "tol_x_px":  20.0,
+    "tol_y_px":  20.0,
+    "lock_hold_sec":  0.8,
+    "aim_timeout_sec":  25.0,
+    "kp_yaw":  0.45,
+    "min_yaw":  0.2,
+    "max_yaw":  0.4,
+    "kp_pitch":  1.0,
+    "ki_pitch":  0.55,
+    "max_pitch":  0.85,
+    "invert_yaw":  false,
+    "invert_pitch":  false,
+    "channel":  "steer_dual",
+    "dryrun":  false,
+    "allow_pitch_sat_fire":  true
+}

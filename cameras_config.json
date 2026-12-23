@@ -1,0 +1,51 @@
+{
+  "orin": {
+    "wifi_ip": "192.168.110.49",
+    "switch_iface": "enP8p1s0",
+    "switch_ip": "10.21.31.50",
+    "ssh_user": "orin1234"
+  },
+  "gos_ip": "10.21.31.104",
+  "cameras": [
+    {
+      "id": "cam1",
+      "role": "left",
+      "label": "左相机",
+      "model": "HM-TD2068T-10/Q",
+      "serial": "HM-TD2068T-10/Q20260730ACCHEA8301555",
+      "mac": "a4:4c:62:60:dc:33",
+      "ip": "10.21.31.212",
+      "netmask": "255.255.255.0",
+      "gateway": "10.21.31.1",
+      "http_port": 80,
+      "sdk_port": 8000,
+      "rtsp_port": 554,
+      "user": "admin",
+      "password": "zhaojinlong123#",
+      "rtsp_main": "rtsp://admin:zhaojinlong123%23@10.21.31.212:554/Streaming/Channels/101",
+      "rtsp_sub": "rtsp://admin:zhaojinlong123%23@10.21.31.212:554/Streaming/Channels/102",
+      "resolution": [640, 512],
+      "fps": 50
+    },
+    {
+      "id": "cam2",
+      "role": "right",
+      "label": "右相机",
+      "model": "HM-TD2068T-10/Q",
+      "serial": "HM-TD2068T-10/Q20260730ACCHEA8301566",
+      "mac": "a4:4c:62:60:dc:40",
+      "ip": "10.21.31.211",
+      "netmask": "255.255.255.0",
+      "gateway": "10.21.31.1",
+      "http_port": 80,
+      "sdk_port": 8000,
+      "rtsp_port": 554,
+      "user": "admin",
+      "password": "zhaojinlong123#",
+      "rtsp_main": "rtsp://admin:zhaojinlong123%23@10.21.31.211:554/Streaming/Channels/101",
+      "rtsp_sub": "rtsp://admin:zhaojinlong123%23@10.21.31.211:554/Streaming/Channels/102",
+      "resolution": [640, 512],
+      "fps": 50
+    }
+  ]
+}

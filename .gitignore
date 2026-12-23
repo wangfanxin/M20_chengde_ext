@@ -1,0 +1,10 @@
+# Runtime logs & Python cache
+logs/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large raw calibration pairs & captured datasets (keep calibrated calib/ outputs!)
+calib_data/
+dataset/
+datasets/

@@ -1,0 +1,8 @@
+{
+  "backend": "modbus_tcp",
+  "host": "192.168.1.253",
+  "port": 1030,
+  "unit_id": 1,
+  "coil_addr": 0,
+  "pulse_sec": 2.0
+}
